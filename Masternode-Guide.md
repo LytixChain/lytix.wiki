@@ -49,9 +49,9 @@ On the Masternode:
 10. Edit the lytix.conf file (located in the .lytix directory)
 11. Enter the following replacing with your values:
 
-rpcallowip=127.0.0.1
-listen=1
-server=1
+rpcallowip=127.0.0.1<br>
+listen=1<br>
+server=1<br>
 daemon=1
 logtimestamps=1
 maxconnections=256
