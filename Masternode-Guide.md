@@ -43,7 +43,7 @@ masternode=1
 externalip=IP_Address_of_Masternode
 bind=IP_Address_of_Masternode
 masternodeaddr=IP_Address_of_Masternode
-masternodeprivkey=Output_from_step_2```
+masternodeprivkey=Output_from_step_2 ````
 
 12. Save the file
 13. shutdown the client on the masternode:
