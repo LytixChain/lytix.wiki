@@ -52,14 +52,14 @@ On the Masternode:
 rpcallowip=127.0.0.1<br>
 listen=1<br>
 server=1<br>
-daemon=1
-logtimestamps=1
-maxconnections=256
-masternode=1
-externalip=IP_Address_of_Masternode
-bind=IP_Address_of_Masternode
-masternodeaddr=IP_Address_of_Masternode
-masternodeprivkey=Output_from_step_2
+daemon=1<br>
+logtimestamps=1<br>
+maxconnections=256<br>
+masternode=1<br>
+externalip=IP_Address_of_Masternode<br>
+bind=IP_Address_of_Masternode<br>
+masternodeaddr=IP_Address_of_Masternode<br>
+masternodeprivkey=Output_from_step_2<br>
 
 12. Save the file
 13. shutdown the client on the masternode:
