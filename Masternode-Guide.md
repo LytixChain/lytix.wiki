@@ -33,7 +33,7 @@ On the Masternode:
 10. Edit the lytix.conf file (located in the .lytix directory)
 11. Enter the following replacing with your values:
 
-rpcallowip=127.0.0.1
+```rpcallowip=127.0.0.1
 listen=1
 server=1
 daemon=1
@@ -43,7 +43,7 @@ masternode=1
 externalip=IP_Address_of_Masternode
 bind=IP_Address_of_Masternode
 masternodeaddr=IP_Address_of_Masternode
-masternodeprivkey=Output_from_step_2
+masternodeprivkey=Output_from_step_2```
 
 12. Save the file
 13. shutdown the client on the masternode:
