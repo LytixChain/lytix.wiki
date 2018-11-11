@@ -15,6 +15,7 @@ tar zxvf  lytix-1.5.7-x86_64-linux-gnu.tar.gz
 cd   lytix-1.5.7
 sudo cp -r * /usr/local```
 
+```
 Method = cold client wallet + Masternode hosted on Linux
 
 Need:
