@@ -28,8 +28,10 @@ Lytix is now on your machine with all the libraries it needs to function. If you
 
 If you want to run the daemon (application process) in the background and use the cli you can edit the ~/.lytix/lytix.conf file to have it run as a daemon all the time. Using your favorite text editor (I like vi) you just simply add:
 
-```server=1
-daemon=1```
+```
+server=1
+daemon=1
+```
 
 Save the file and then start the lytixd application by simply typing:
 
