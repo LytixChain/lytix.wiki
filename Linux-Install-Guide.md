@@ -2,7 +2,7 @@
 
 There are 2 ways that we'll show how to install the client on a Linux host. One method is through installing the binaries provided here on GitHub. The second method will be to compile the source locally.
 
-Binary copy and run
+**Binary copy and run**
 
 To install the binaries and run them go to the Releases page and find the latest release and click on it. Most linux installs will use the binaries labelled with the *x86_64-linux-gnu.tar.gz suffix.
 
@@ -52,6 +52,8 @@ To turn off mining you can type:
 To turn off the daemon type:
 
 ```lytix-cli stop```
+
+**Compile from Source**
 
 To build from source there are more steps to take. You will need to ensure that you have the right libraries and compilation tools necessary to build the software. Please note that this is not working well on the latest Ubuntu and gentoo releases (18.10.)
 
