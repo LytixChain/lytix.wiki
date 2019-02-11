@@ -29,4 +29,10 @@ First thing is to use an operating system that you are familiar with and use the
 
 Don't run anything that has remote access as a privileged user - don't have web, sql, or other applications running as root or Administrator. If an attacked compromises that service then you don't want them to immediately have privileged access right away. Remember, you are buying time here. The longer it takes and the more difficult you make it then the more likely they will make a mistake and you have a chance to stop them or recover.
 
-If you are running Linux make sure you preform root level access to things as sudo. sudo logs who has done what and those logs can be beneficial in the future. Make sure you create a regular user to run your daemons.
+If you are running Linux make sure you preform root level access to things as sudo. sudo logs who has done what and those logs can be beneficial in the future. Make sure you create a regular user to run your daemons. Don't use a password you use everywhere. 
+
+Limit the attack surface. Most providers will let you use a firewall. If you are running Lytix then the only port you need open is:
+
+TCP 27071
+
+Limit ssh to just  you
