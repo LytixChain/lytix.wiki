@@ -23,3 +23,10 @@ Take precautions with this like you would with a handful of cash in a really bad
 
 Ok, so you're operating environment is in good shape. You've got a healthy does of paranoia and you're ready to start on your server security or VPS (virtual private server.)
 
+Just keep in mind that you are already protecting the prize (your cold wallet - that's where the coins are) and that is what an attacker is really after. However, you owe it to the community and others to take care of your online assets. There's no need to have your box poisoning the network or be a launching point for attacks against others.
+
+First thing is to use an operating system that you are familiar with and use the practices above to keep that safe. Keep the software updated regularly (really do this at least once a week.) Keep your applications updated as well. Possibly, have a test server to test changes first to see what the impact will be. It's no good to have a secure server if nothing works.
+
+Don't run anything that has remote access as a privileged user - don't have web, sql, or other applications running as root or Administrator. If an attacked compromises that service then you don't want them to immediately have privileged access right away. Remember, you are buying time here. The longer it takes and the more difficult you make it then the more likely they will make a mistake and you have a chance to stop them or recover.
+
+If you are running Linux make sure you preform root level access to things as sudo. sudo logs who has done what and those logs can be beneficial in the future. Make sure you create a regular user to run your daemons.
