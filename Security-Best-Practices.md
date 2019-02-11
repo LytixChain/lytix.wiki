@@ -35,4 +35,8 @@ Limit the attack surface. Most providers will let you use a firewall. If you are
 
 TCP 27071
 
-Limit ssh to just  you
+Limit ssh or remote desktop (TCP 3389) to just your networks. Also, a good practice is to change the port ssh listens on in the /etc/ssh.conf file from 22 to something that you know. This will keep the scanners off your back. Less eyes on your system is better.
+
+Keep an eye on your log files and on disk space. Any variance in these or several logon failures could mean trouble is on the way. Prepare for the worst. If you can make a backup of your server or create a snapshot it will help in case of failure. I do this often.
+
+Just remember to not use the same passwords everywhere and not use them based on any information that is out there in your online social life. Attackers will go through all of your postings and online info to build a good password database of passwords that you use. Also, bitcointalk is a fun place but is frequently hacked (remember best of the best.) Change that password often and don't use it anywhere else.  
