@@ -1,6 +1,6 @@
 Good security starts with the person's actions behind the keyboard. Your actions and the risks you take are more likely to increase your likelihood of compromise more than any Operation System or piece of code ever would. Keep that in mind when you are in the world of crypto. The best of the best are involved in parting you with your coins or the coins on exchanges. 
 
-Local security
+# Local security
 
 Let's start on where the likely compromise point is going to be - your local workstation or laptop. Let's focus on behaviour first.
 
@@ -22,6 +22,8 @@ Back up your wallets often and keep them in a safe place - use the safe with the
 Take precautions with this like you would with a handful of cash in a really bad neighbourhood. It's important. Stuff happens and it might get corrupt somehow. Backups are a must.
 
 Ok, so you're operating environment is in good shape. You've got a healthy does of paranoia and you're ready to start on your server security or VPS (virtual private server.)
+
+# VPS Security
 
 Just keep in mind that you are already protecting the prize (your cold wallet - that's where the coins are) and that is what an attacker is really after. However, you owe it to the community and others to take care of your online assets. There's no need to have your box poisoning the network or be a launching point for attacks against others.
 
