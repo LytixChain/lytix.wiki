@@ -1,0 +1,3 @@
+This proposal provides funding for the continued development, marketing, and operations of the Lytix Blockchain team as we continue building the Lytix cryptocurrency ecosystem. 
+
+These activities include continued improvements and development of the current Lytix core wallet, improvements to our public RPC API infrastructure, hosting costs, marketing resources, communications, community management, and other expenses, among other things that are necessary for the continued growth and development of Lytix.
