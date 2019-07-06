@@ -4,19 +4,19 @@ There are 2 ways that we'll show how to install the client on a Linux host. One 
 
 **Binary copy and run**
 
-To install the binaries and run them go to the Releases page and find the latest release and click on it. Most linux installs will use the binaries labelled with the *x86_64-linux-gnu.tar.gz suffix.
+To install the binaries and run them go to the Releases page and find the latest release and click on it. Most Linux installs will use the binaries labelled with the *x86_64-linux-gnu.tar.gz suffix.
 
-On the Linux host you want to install get the following file (for this example we'll use 1.7.1:
+On the Linux host you want to install get the following file (for this example we'll use 2.0.1:
 
-```wget https://github.com/LytixChain/lytix/releases/download/v1.7.1/lytix-1.7.1-x86_64-linux-gnu.tar.gz```
+```wget https://github.com/LytixChain/lytix/releases/download/v2.0.1/lytix-2.0.1-x86_64-linux-gnu.tar.gz```
 
 Untar and unzip the archive by running:
 
-```tar zxvf lytix-1.7.1-x86_64-linux-gnu.tar.gz```
+```tar zxvf lytix-2.0.1-x86_64-linux-gnu.tar.gz```
 
 Change into the directory:
 
-```cd lytix-1.7.1```
+```cd lytix-2.0.1```
 
 Copy over the files to /usr/local (you will most likely have this in your path):
 
@@ -26,7 +26,7 @@ Lytix is now on your machine with all the libraries it needs to function. If you
 
 ```lytix-qt```
 
-If you want to run the daemon (application process) in the background and use the cli you can edit the ~/.lytix/lytix.conf file to have it run as a daemon all the time. Using your favorite text editor (I like vi) you just simply add:
+If you want to run the daemon (application process) in the background and use the cli you can edit the ~/.lytix/lytix.conf file to have it run as a daemon all the time. Using your favourite text editor (I like vi) you just simply add:
 
 ```
 server=1
@@ -55,7 +55,7 @@ To turn off the daemon type:
 
 **Compile from Source**
 
-To build from source there are more steps to take. You will need to ensure that you have the right libraries and compilation tools necessary to build the software. Please note that this is not working well on the latest Ubuntu and gentoo releases (18.10.)
+To build from source there are more steps to take. You will need to ensure that you have the right libraries and compilation tools necessary to build the software. Please note that this is not working well on the latest Ubuntu and Gentoo releases (18.10.)
 
 For Ubuntu Linux builds the following packages are typically needed (works well on 16.04 Ubuntu:
 ```sudo add-apt-repository -y ppa:bitcoin/bitcoin
