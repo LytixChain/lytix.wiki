@@ -1,4 +1,4 @@
-So, this sucks, but to get on the right chain I've done the following:
+To get on the right chain I've done the following:
 
 1. stop lytixd or the lytix-qt
 2. copy over the .lytix or the %appdata%\Lytix directory to .lytix.old or Lytix.old
@@ -11,3 +11,12 @@ So, this sucks, but to get on the right chain I've done the following:
 very lame and very sorry for whatever has caused it
 
 bootstrap is here: https://github.com/LytixChain/lytix/releases/download/v2.0.1/bootstrap.dat
+
+Another method is to download the prebuilt Lytix directory and copy over the following files from your directory - https://github.com/LytixChain/lytix/releases/download/v2.0.1/lytix_dir.tar.gz:
+
+wallet.dat
+lytix.conf
+masternode.conf
+maxnode.conf
+
+start up the daemon and it should synch to the blocks on the explorer http://explorer.lytixchain.org
