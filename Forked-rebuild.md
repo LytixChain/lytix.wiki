@@ -18,10 +18,10 @@ Another method:
 4. Unzip the file in the same area as your old directory
 5. Copy over the following files from your directory to lytix_dir
 
-wallet.dat
-lytix.conf
-masternode.conf
-maxnode.conf
+* wallet.dat
+* lytix.conf
+* masternode.conf
+* maxnode.conf
 
 6. Move the lytix_dir directory over to Lytix (Windows, Mac )or .lytix (Linux)
 7. Start up the daemon and it should synch to the blocks on the explorer http://explorer.lytixchain.org
