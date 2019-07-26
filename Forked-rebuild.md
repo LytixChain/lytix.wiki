@@ -1,7 +1,7 @@
-To get on the right chain I've done the following:
+# To get on the right chain I've done the following:
 
 1. stop lytixd or the lytix-qt
-2. copy over the .lytix or the %appdata%\Lytix directory to .lytix.old or Lytix.old
+2. copy over the .lytix (Linux) or the %appdata%\Lytix (Windows) directory to .lytix.old or Lytix.old
 3. create a new .lytix directory or Lytix directory
 4. copy over my wallet.dat, lytix.conf, masternode.conf, and maxnode.conf over from the old directory to the new
 5. put the bootstrap.dat in the new directory
@@ -10,7 +10,7 @@ To get on the right chain I've done the following:
 
 Bootstrap is here: https://github.com/LytixChain/lytix/releases/download/v2.0.1/bootstrap.dat
 
-Another method:
+# Another method:
 
 1. Stop the app or the daemon
 2. Move your .lytix or %APPDATA%\Lytix directory to something like .lytix_bak or Lytix_old 
