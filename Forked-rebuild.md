@@ -8,15 +8,20 @@ To get on the right chain I've done the following:
 6. start lytixd or the lytix-qt app
 7. let it rebuild
 
-very lame and very sorry for whatever has caused it
+Bootstrap is here: https://github.com/LytixChain/lytix/releases/download/v2.0.1/bootstrap.dat
 
-bootstrap is here: https://github.com/LytixChain/lytix/releases/download/v2.0.1/bootstrap.dat
+Another method:
 
-Another method is to download the prebuilt Lytix directory and copy over the following files from your directory - https://github.com/LytixChain/lytix/releases/download/v2.0.1/lytix_dir.zip:
+1. Stop the app or the daemon
+2. Move your .lytix or %APPDATA%\Lytix directory to something like .lytix_bak or Lytix_old 
+3. Download the prebuilt Lytix directory https://github.com/LytixChain/lytix/releases/download/v2.0.1/lytix_dir.zip
+4. Unzip the file in the same area as your old directory
+5. Copy over the following files from your directory to lytix_dir
 
 wallet.dat
 lytix.conf
 masternode.conf
 maxnode.conf
 
-start up the daemon and it should synch to the blocks on the explorer http://explorer.lytixchain.org
+6. Move the lytix_dir directory over to Lytix (Windows, Mac )or .lytix (Linux)
+7. Start up the daemon and it should synch to the blocks on the explorer http://explorer.lytixchain.org
