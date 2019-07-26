@@ -12,7 +12,7 @@ very lame and very sorry for whatever has caused it
 
 bootstrap is here: https://github.com/LytixChain/lytix/releases/download/v2.0.1/bootstrap.dat
 
-Another method is to download the prebuilt Lytix directory and copy over the following files from your directory - https://github.com/LytixChain/lytix/releases/download/v2.0.1/lytix_dir.tar.gz:
+Another method is to download the prebuilt Lytix directory and copy over the following files from your directory - https://github.com/LytixChain/lytix/releases/download/v2.0.1/lytix_dir.zip:
 
 wallet.dat
 lytix.conf
