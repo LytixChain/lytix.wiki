@@ -58,7 +58,8 @@ To turn off the daemon type:
 To build from source there are more steps to take. You will need to ensure that you have the right libraries and compilation tools necessary to build the software. Please note that this is not working well on the latest Ubuntu and Gentoo releases (18.10.)
 
 For Ubuntu Linux builds the following packages are typically needed (works well on 16.04 Ubuntu:
-```sudo add-apt-repository -y ppa:bitcoin/bitcoin
+```
+sudo add-apt-repository -y ppa:bitcoin/bitcoin
 sudo apt-get update
 sudo apt-get -y install build-essential libtool autotools-dev autoconf pkg-config libssl-dev libevent-dev libboost-all-dev libprotobuf-dev protobuf-compiler libdb4.8-dev libdb4.8++-dev automake git
 
