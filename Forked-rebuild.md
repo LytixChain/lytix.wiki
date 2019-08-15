@@ -1,5 +1,6 @@
 # To get on the right chain I've done the following:
 
+0. Download the latest release 2.0.3. It has the correct checkpoints.
 1. stop lytixd or the lytix-qt
 2. copy over the .lytix (Linux) or the %appdata%\Lytix (Windows) directory to .lytix.old or Lytix.old
 3. create a new .lytix directory or Lytix directory
@@ -12,6 +13,7 @@ Bootstrap is here: https://github.com/LytixChain/lytix/releases/download/v2.0.3/
 
 # Another method:
 
+0. Download the latest release 2.0.3. It has the correct checkpoints.
 1. Stop the app or the daemon
 2. Move your .lytix or %APPDATA%\Lytix directory to something like .lytix_bak or Lytix_old 
 3. Download the prebuilt Lytix directory https://github.com/LytixChain/lytix/releases/download/v2.0.3/lytix_dir.zip
