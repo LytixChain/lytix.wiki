@@ -9,14 +9,14 @@
 6. start lytixd or the lytix-qt app
 7. let it rebuild
 
-Bootstrap is here: https://github.com/LytixChain/lytix/releases/download/v2.0.3/bootstrap.dat
+Bootstrap is here: https://www.lytixchain.org/repair/bootstrap.dat
 
 # Another method:
 
 0. Download the latest release 2.0.3. It has the correct checkpoints.
 1. Stop the app or the daemon
 2. Move your .lytix or %APPDATA%\Lytix directory to something like .lytix_bak or Lytix_old 
-3. Download the prebuilt Lytix directory https://github.com/LytixChain/lytix/releases/download/v2.0.3/lytix_dir.zip
+3. Download the prebuilt Lytix directory https://www.lytixchain.org/repair/lytix_dir.zip
 4. Unzip the file in the same area as your old directory
 5. Copy over the following files from your directory to lytix_dir
 
