@@ -37,7 +37,7 @@ Still in the cold wallet:
 
 4. Send 100000 LYTX to the address in step 2 like so ```sendtoaddress Your_maxnode_address 100000```
 5. Wait a few minutes while the transaction processes
-6. In the debug window type ```maxrnode outputs```
+6. In the debug window type ```maxnode outputs```
 7. Open the maxnode.conf file and enter the following below the example:
 
 Your_Maxnode_Name IP_Address_of_Your_Maxnode:27071 Output_of_Step_1 Output_of_Step_6 (Make sure to include the trailing number 0 or 1 or 2, etc)
