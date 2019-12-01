@@ -4,22 +4,30 @@ Ubuntu Masternode VPS prep:
 
 For Ubuntu Linux builds the following packages are typically needed (works well on 16.04 Ubuntu:
 
-``sudo add-apt-repository -y ppa:bitcoin/bitcoin
+``
+sudo add-apt-repository -y ppa:bitcoin/bitcoin
+
 sudo apt-get update
-sudo apt-get -y install build-essential libtool autotools-dev autoconf pkg-config libssl-dev libevent-dev libboost-all-dev libprotobuf-dev protobuf-compiler libdb4.8-dev libdb4.8++-dev automake git``
+
+sudo apt-get -y install build-essential libtool autotools-dev autoconf pkg-config libssl-dev libevent-dev libboost-all-dev libprotobuf-dev protobuf-compiler libdb4.8-dev libdb4.8++-dev automake git
+``
 
 After that the easiest way to pull the binaries and get it up and running is to head to https://github.com/LytixChain/lytix/releases and grab the latest release:
 
-``wget https://github.com/LytixChain/lytix/releases/download/v2.0.1/lytix-2.0.1-Linux-x86_64.tar.gz
-tar zxvf  lytix-2.0.1-Linux-x86_64.tar.gz
-cd   lytix-2.0.1
+``
+wget https://github.com/LytixChain/lytix/releases/download/v2.1.0/lytix-2.1.0-Linux-x86_64.tar.gz
+
+tar zxvf  lytix-2.1.0-Linux-x86_64.tar.gz
+
+cd   lytix-2.1.0
+
 sudo cp -r * /usr/local``
 
 Method = cold client wallet + Masternode hosted on Linux
 
 Need:
 
-5001 LYTX
+10001 LYTX
 Cold client machine with Lytix wallet
 Linux server running Lytix wallet
 
@@ -34,7 +42,7 @@ Copy both entries and save them
 
 Still in the cold wallet:
 
-4. Send 5000 LYTX to the address in step 2
+4. Send 10000 LYTX to the address in step 2
 5. Wait a few minutes while the transaction processes
 6. In the debug window type ```masternode outputs```
 7. Open the masternode.conf file and enter the following below the example:
