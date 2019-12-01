@@ -6,17 +6,25 @@ There are 2 ways that we'll show how to install the client on a Linux host. One 
 
 To install the binaries and run them go to the Releases page and find the latest release and click on it. Most Linux installs will use the binaries labelled with the *x86_64-linux-gnu.tar.gz suffix.
 
-On the Linux host you want to install get the following file (for this example we'll use 2.0.1:
+On the Linux host you want to install get the following file (for this example we'll use version 2.1.0):
 
-```wget https://github.com/LytixChain/lytix/releases/download/v2.0.1/lytix-2.0.1-x86_64-linux-gnu.tar.gz```
+```wget https://github.com/LytixChain/lytix/releases/download/v2.1.0/lytix-2.1.0-Linux-ARM.32.bit.tar.gz```
+
+OR
+
+```wget https://github.com/LytixChain/lytix/releases/download/v2.1.0/lytix-2.1.0-Linux-ARM.64.bit.tar.gz```
 
 Untar and unzip the archive by running:
 
-```tar zxvf lytix-2.0.1-x86_64-linux-gnu.tar.gz```
+```tar zxvf lytix-2.1.0-Linux-ARM.32.bit.tar.gz```
+
+OR
+
+```tar zxvf lytix-2.1.0-Linux-ARM.64.bit.tar.gz```
 
 Change into the directory:
 
-```cd lytix-2.0.1```
+```cd lytix-2.1.0```
 
 Copy over the files to /usr/local (you will most likely have this in your path):
 
@@ -26,7 +34,7 @@ Lytix is now on your machine with all the libraries it needs to function. If you
 
 ```lytix-qt```
 
-If you want to run the daemon (application process) in the background and use the cli you can edit the ~/.lytix/lytix.conf file to have it run as a daemon all the time. Using your favourite text editor (I like vi) you just simply add:
+If you want to run the daemon (application process) in the background and use the cli you can edit the ~/.lytix/lytix.conf file to have it run as a daemon all the time. Using your favorite text editor (I like vi) you just simply add:
 
 ```
 server=1
