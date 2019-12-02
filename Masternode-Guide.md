@@ -10,15 +10,15 @@ sudo apt-get -y install build-essential libtool autotools-dev autoconf pkg-confi
 
 After that the easiest way to pull the binaries and get it up and running is to head to https://github.com/LytixChain/lytix/releases and grab the latest release:
 
-> ``
-wget https://github.com/LytixChain/lytix/releases/download/v2.1.0/lytix-2.1.0-Linux-x86_64.tar.gz
 
-tar zxvf  lytix-2.1.0-Linux-x86_64.tar.gz
+`wget https://github.com/LytixChain/lytix/releases/download/v2.1.0/lytix-2.1.0-Linux-x86_64.tar.gz`
 
-cd   lytix-2.1.0
+`tar zxvf  lytix-2.1.0-Linux-x86_64.tar.gz`
 
-sudo cp -r * /usr/local
-> ``
+`cd   lytix-2.1.0`
+
+`sudo cp -r * /usr/local`
+
 Method = cold client wallet + Masternode hosted on Linux
 
 Need:
